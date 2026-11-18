@@ -16,6 +16,16 @@
   <ExtraSearchTerms>nuzlocke soullink pokemon tracker infinite fusion romhack</ExtraSearchTerms>
   <Requires>Internet access on the first start: it downloads the Pokémon sprites, badges, trainer pictures and game covers (a few minutes). Installing the app on a phone needs HTTPS, for example through a reverse proxy.</Requires>
   <Changes>
+### 6.0
+- New Run and Settings are pages; the games as a grid of covers
+- The Journey is a route band; level caps only for gyms and the League by default
+- Statistics page like a game-over screen: scorecards, catch curve, awards, hall of fame
+- Rules tab grouped by theme, guided tours, evolution items on the Overview
+- Optional accounts (new variable LOCKSTEP_ACCOUNTS), each player lists only their own runs
+### 5.7
+- Route lists, level caps and ROM hack data checked against the games
+- Yellow is its own game pack; Blazing Emerald v1.5.1 and v1.6
+- Official badge names in every language; backups carry rule presets
 ### 5.6
 - HeartGold/SoulSilver: curated route order, Johto and Kanto sections, new rule "Include Kanto"
 - Randomizer evolution rules for every official Gen 1-7 game, checked against the randomizer
