@@ -16,6 +16,11 @@
   <ExtraSearchTerms>nuzlocke soullink pokemon tracker infinite fusion romhack</ExtraSearchTerms>
   <Requires>Internet access on the first start: it downloads the Pokémon sprites, badges, trainer pictures and game covers (a few minutes). Installing the app on a phone needs HTTPS, for example through a reverse proxy.</Requires>
   <Changes>
+### 6.1
+- Every route lists its wild Pokémon and its trainers, from the games' own data
+- Trainers can be ticked off as beaten; the Journey shows the next opponent's team
+- 3DS games, Rising Ruby, Sinking Sapphire and Infinite Fusion: only the level-cap fights
+- New ROM hack Platinum Kaizo; two-game packs get a diagonally split cover
 ### 6.0
 - New Run and Settings are pages; the games as a grid of covers
 - The Journey is a route band; level caps only for gyms and the League by default
