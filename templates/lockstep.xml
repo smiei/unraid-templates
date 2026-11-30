@@ -69,6 +69,7 @@ Full notes: https://github.com/smiei/lockstep/releases
   <License>MIT</License>
 
   <Config Name="WebUI" Target="3000" Default="3000" Mode="tcp" Description="Port of the web interface." Type="Port" Display="always" Required="true" Mask="false">3000</Config>
+  <Config Name="Emulator scripts" Target="55356" Default="55356" Mode="tcp" Description="Auto-tracking: the Lua scripts for mGBA, BizHawk and DeSmuME connect to this port. Not needed for RetroArch." Type="Port" Display="advanced" Required="false" Mask="false">55356</Config>
   <Config Name="Database" Target="/app/db" Default="/mnt/user/appdata/lockstep" Mode="rw" Description="Your runs (SQLite database) and imported game packs. Back this folder up." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/lockstep</Config>
   <Config Name="Pokémon sprites" Target="/app/public/pokemon-sprites" Default="/mnt/user/appdata/lockstep/pokemon-sprites" Mode="rw" Description="Downloaded once and kept across updates. Without it, every image update downloads them again (a few minutes)." Type="Path" Display="always" Required="false" Mask="false">/mnt/user/appdata/lockstep/pokemon-sprites</Config>
   <Config Name="Trainer pictures" Target="/app/public/trainers" Default="/mnt/user/appdata/lockstep/trainers" Mode="rw" Description="Boss-trainer pictures, downloaded once and kept across updates. Your own pictures go here too and are never overwritten." Type="Path" Display="always" Required="false" Mask="false">/mnt/user/appdata/lockstep/trainers</Config>
