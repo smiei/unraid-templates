@@ -71,7 +71,7 @@
 Full notes: https://github.com/smiei/lockstep/releases
   </Changes>
   <Date>2026-11-01</Date>
-  <License>MIT</License>
+  <License>AGPL-3.0-or-later</License>
 
   <Config Name="WebUI" Target="3000" Default="3000" Mode="tcp" Description="Port of the web interface." Type="Port" Display="always" Required="true" Mask="false">3000</Config>
   <Config Name="Emulator scripts" Target="55356" Default="55356" Mode="tcp" Description="Auto-tracking: the Lua scripts for mGBA, BizHawk and DeSmuME connect to this port. Not needed for RetroArch." Type="Port" Display="advanced" Required="false" Mask="false">55356</Config>
