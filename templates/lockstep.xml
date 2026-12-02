@@ -21,6 +21,7 @@
 - Stream overlay for OBS, for one to three players
 - New website with a guide: smiei.github.io/lockstep
 - The emulator scripts connect on the new port 55356
+- Covers for ROM hacks and Infinite Fusion with your own SteamGridDB API key (new optional field)
 ### 6.1
 - Every route lists its wild Pokémon and its trainers, from the games' own data
 - Tick trainers off, enter a listed Pokémon with one tap; the Journey shows the next opponent's team
@@ -84,6 +85,7 @@ Full notes: https://github.com/smiei/lockstep/releases
   <Config Name="Accounts" Target="LOCKSTEP_ACCOUNTS" Default="ask|off|on" Description="ask: a fresh installation asks once whether people log in with an account (an installation that already has runs is not asked). off: no accounts, everybody who opens the address sees every run. on: accounts are required. With accounts, everybody lists only their own runs and friends register with an invite code." Type="Variable" Display="always" Required="false" Mask="false">ask</Config>
   <Config Name="Auto-tracking" Target="LOCKSTEP_SYNC" Default="on|off" Description="off switches off reading games from RetroArch (catches, evolutions, team and badges entered from the running game) for the whole installation." Type="Variable" Display="advanced" Required="false" Mask="false">on</Config>
   <Config Name="Trainer picture download" Target="TRAINER_SPRITES" Default="on|off" Description="off skips downloading the boss-trainer pictures from Pokémon Showdown." Type="Variable" Display="advanced" Required="false" Mask="false">on</Config>
+  <Config Name="SteamGridDB API key" Target="STEAMGRIDDB_API_KEY" Default="" Description="Optional. Your own SteamGridDB API key (steamgriddb.com, Preferences, API): with it, ROM hacks and Infinite Fusion get their covers too. Empty: they show a drawn tile." Type="Variable" Display="always" Required="false" Mask="true"></Config>
   <Config Name="Cover download" Target="COVERS" Default="on|off" Description="off skips downloading the game covers." Type="Variable" Display="advanced" Required="false" Mask="false">on</Config>
   <Config Name="DATABASE_URL" Target="DATABASE_URL" Default="file:/app/db/nuzlocke.db" Description="Where the database lives inside the container. Leave as is." Type="Variable" Display="advanced" Required="true" Mask="false">file:/app/db/nuzlocke.db</Config>
 </Container>
